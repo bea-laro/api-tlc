@@ -149,6 +149,11 @@ app.post('/cadastrar', async (req, res) => {
     }
 });
 
+//Area dos creditos
+app.get('/creditos', (req, res) => {
+    res.render('pagCreditos');
+});
+
 // Área inicial 
     app.get('/home', exigirLogin, (req, res) => {
     res.render('pagHome', { layout: 'painel', titulo: 'Início', ativoHome: true });
