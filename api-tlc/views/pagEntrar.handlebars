@@ -1,31 +1,19 @@
-<main class="d-flex flex-column min-vh-100">
-    {{!-- cabeçalho --}}
-    <header class="w-100 p-3" style="background-color: #ff914d">
-        <div class="row align-items-center g-0">
-            <div class="col-2 ps-5">
-                <img src="/img/logo.png" alt="Logo" class="img-fluid" style="max-width: 50px;">
-            </div>
-            <div class="col-8 text-center">
-                <h1 class="m-0">Treinamento de Liderança Cristã</h1>
-            </div>
-            <div class="col-2"></div>
-        </div>
-    </header>
+<main style="background-color: ;">
     {{!-- conteudo --}}
-    <div class="container d-flex flex-column flex-grow-1">
-        <div class="row pt-4 flex-grow-1">
-            <div class="col-6 p-5 pt-3 rounded-start-4 d-flex flex-column justify-content-center align-items-center text-center" style="background-color: #ff914d">
+    <div class="container d-flex flex-column justify-content-center min-vh-100">
+        <div class="row justify-content-center">
+            <div class="col-4 p-5 pt-3 rounded-start-4 d-flex flex-column justify-content-center align-items-center text-center" style="background-color: #ff914d">
                 <div class="mb-6">
                     <img src="/img/logo.png" alt="Logo" class="img-fluid mb-5" style="max-width: 80px;">
                 </div>
                 <div class="mb-6 ">
                     <h1 class="fs-4">Seja bem-vindo!</h1>
                     <br>
-                    <h1 class="fs-4">Para acessar a plataforma</h1> 
-                    <h1 class="fs-4">logue com as suas informações pessoais.</h1>
+                    <h1 class="fs-5">Para acessar a plataforma</h1> 
+                    <h1 class="fs-5">logue com as suas informações pessoais.</h1>
                 </div>
             </div>
-            <div class="col-6 p-5 rounded-end-4 d-flex flex-column justify-content-center align-items-center text-center" style="background-color: rgb(248, 247, 246)">
+            <div class="col-5 p-5 rounded-end-4 d-flex flex-column justify-content-center align-items-center text-center" style="background-color: rgb(248, 247, 246)">
                 <h2 class="mb-4">Faça seu login</h2>
 
                 {{#if sucesso}}
